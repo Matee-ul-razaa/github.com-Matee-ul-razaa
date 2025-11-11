@@ -64,16 +64,6 @@ Repository: https://github.com/bilalhaidr/NICHE-23
 
 ---
 
-## 📈 GitHub Stats  
-> *(Optional — add these if you want visuals)*
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact" />
-</p>
-
----
-
 ## 🎖️ Achievements & Certifications
 - 🏅 Web Development Internship – Cortexis Solutions (2025)
 - 🐍 Python with AI Mastery – Hadi E-Learning (2025)
